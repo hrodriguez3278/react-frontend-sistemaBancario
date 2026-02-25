@@ -364,30 +364,5 @@ npm run preview
 ### Variables de Entorno en Producción
 Asegúrate de configurar `VITE_API_URL` en tu plataforma de hosting.
 
-## 🤝 Contribución
-
-1. Fork el proyecto
-2. Crea tu feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit tus cambios (`git commit -m 'Add some AmazingFeature'`)
-4. Push al branch (`git push origin feature/AmazingFeature`)
-5. Abre un Pull Request
-
-## 📄 Licencia
-
-Este proyecto está bajo la licencia especificada en el archivo LICENSE.
-
-## 👥 Autores
-
-- Tu Nombre - Desarrollo inicial
-
-## 🐛 Reporte de Bugs
-
-Para reportar bugs, por favor abre un issue en el repositorio.
-
-## 📞 Contacto
-
-Para preguntas o sugerencias, contacta a través del repositorio.
-
----
 
 Desarrollado con ❤️ usando React + TypeScript + Vite
